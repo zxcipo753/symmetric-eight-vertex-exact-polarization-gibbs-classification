@@ -46,7 +46,7 @@ def row(n, w, X=0, Z=0, mark=""):
             for l in (1, -1):
                 b, z = passage(d, u, l, w)
                 if b == (-1) ** X * l:
-                    t += z * l**Z * ({"h": l, "v": d[0], "": 1}[mark])
+                    t += z * b**Z * ({"h": l, "v": d[0], "": 1}[mark])
             r.append(t)
         T.append(r)
     return T
@@ -350,6 +350,7 @@ def critical_checks():
 def finite_checks():
     tensor_checks()
     critical_checks()
+    check(row(2, (1, 2, 5, 1), 1, 1)[0] == [0, -3, 9, 0], "signed flip seam")
     for c in (5, Q(9, 2), 4):
         for n in (2, 3, 4, 5, 7, 9):
             k = Q(c).denominator

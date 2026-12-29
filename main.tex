@@ -170,6 +170,8 @@ Our observable is the staggered electric polarization of
 
 Jimbo, Miwa and Nakayashiki \cite[Sections~1--2]{JMN} derived the product
 from proposed difference equations for correlation functions.
+Quano \cite[Section~5]{Quano} recovered the product at \(n=2\) in the
+\(\mathbb Z_n\)-Baxter model, assuming analyticity for uniqueness.
 Lashkevich and Pugai \cite[Section~5.3]{LP} obtained it by a free-field
 construction. To make the one-point argument apply to a plane Gibbs law
 one needs both the normalization of the exchange equations and the
@@ -177,8 +179,13 @@ identification of the state whose expectation they compute.
 
 The fixed-stub and even-torus formulations used here are those of
 Ma~\cite{Ma}. Bai~\cite{Bai} proves the fixed-stub formula for
-\((a+b+d)/c<1/48\), proves spectral-parameter independence for the
-field limit and evaluates that limit on families meeting this range.
+\((a+b+d)/c<1/48\). In the field supplement, Theorem~A gives existence
+and independence of \(u\) throughout the principal regime at fixed
+\(k,\lambda\). Theorem~B evaluates the field limit for the whole family
+if some \(u\) meets the same bound. For example, the family through
+\((1,2,5,1)\) never does. Its invariant \(C_0\) of Section~\ref{sec:I5}
+is \(21/4\), so \(c^2+d^2=(a+b)^2+2(C_0-1)ab\le(25/8)(a+b)^2\)
+and \((a+b)/c\ge\sqrt{8/25}\).
 We use the elliptic conventions, local triangularization and disk
 polynomial argument of that work. We give the calculations here, including
 the estimates for the other eigenlines and the passage to the full
@@ -664,8 +671,11 @@ On a leading line \eqref{eq:I9} gives the harmonic log-modulus bound through bot
 derivatives of the eigenvalue are exponentially small on smaller collars and in the interior by
 Cauchy--Riemann. For clarity, these bounds first concern the original row. In the staggered row
 the alternating flips and reversal described in Section~\ref{sec:I1} give the same singular
-values at each point. To identify the leading space through a whole connected substrip, use the
-common diagonalization and the uniform separation. On a common leading line the same
+values at each point. At fixed width let \(w(t)\) be a staggered eigenvalue and \(v_i(t)\)
+the original eigenvalues in the respective common eigenbases. Then
+\(\prod_i(|w(t)|^2-|v_i(t)|^2)=0\). The factors are real analytic on the connected strip,
+so one vanishes identically. Thus a single original line gives the modulus even through
+crossings. On a common leading line the same
 log-modulus estimates therefore hold inside. Across zero use the all-line inversion below on a
 fixed disk. Integrating from the regular shift then determines the phase.
 
@@ -1913,17 +1923,20 @@ gate.
 
 The product of the matrix with its transpose is positive semidefinite and is bounded in
 quadratic form by the diagonal of its row sums by \(2xy\le x^2+y^2\). These row sums are at
-most \((1+d^{n/2})\) times the corresponding one-step row sums. This weaker estimate to power
-\(j\) suffices.
+most \((1+d^{n/2})\) times the corresponding one-step row sums. We use this majorant
+only at power \(j_0=\lceil C\log n\rceil\) for sufficiently large \(C\).
 
 There are at most \(2\binom nk\) words with \(k\) changes in either seam. Indeed
 \(\max(1,\lfloor k/2\rfloor)\ge k/3\) for \(k\ge1\). For fixed \(a+d<1\) and large \(n\), the
 exponentially small \(d^{n/2}\) and the extra prefactor can be absorbed into \(\rho^k\) for
 some \((a+d)^{1/3}<\rho<1\), by first treating bounded \(k\) and then using \(k\le n\).
 Eigenvalue monotonicity for positive semidefinite matrices bounds the trace of a positive
-integral power by that of the corresponding diagonal majorant. The binomial sum is at most
-\(2(1+\rho^j)^n\), bounded for \(j\ge C\log n\). The constant words contribute a bounded
-amount. Restrict to the physical face sector and apply the gap to extra powers, obtaining
+integral power by that of the corresponding diagonal majorant. The changing words give at most
+\(2(1+\rho^{j_0})^n=O(1)\). Separately, the two untwisted constant words contribute exactly
+\(2(1+d^n)^{2j_0}=O(1)\) to the unnormalized moment. Restrict to the physical face sector,
+divide the row by its Perron value \(1+d^n\) and remove the single surviving Perron line.
+The remaining squared Hilbert--Schmidt norm at power \(j_0\) is bounded. Each of the
+\(j-j_0\) further powers contracts the norm by a fixed factor less than one, giving
 \eqref{eq:IV1}.
 
 For even tori with comparable sides, replacing a gap of \(j\) unobserved rows by the Perron
@@ -2352,11 +2365,13 @@ integrated equation bounds it by \(C_\eta e^{(2+\eta)|v|}\). Choose \(2+\eta<\pi
 uniformly in \(l\). The strip Poisson kernel is bounded by \(C e^{-\pi|v|/l}\) at fixed
 interior points. Hence differentiation is justified.
 
-By \eqref{eq:V1}, on either boundary the derivative of the log norm of the rescaled gate
-vanishes because the vector on the right of \eqref{eq:V1} is orthogonal to \(w_0(iv)\) in the
-Hermitian inner product. Indeed \(1-A-B-D=0\) continues to the edges, and the normal is real.
-The same computation holds at \(l+iv\). Local gate norm here can equivalently be calculated as
-half its Hilbert--Schmidt norm. Thus \(\partial_\delta b_\delta(v)|_0=-\Re b(iv)\) and
+For a gate \(G\) with unnormalized weights \(w\), the scale is
+\(\|G\|_{\mathrm{HS}}/2=(\tfrac12\sum_{j=1}^4|w_j|^2)^{1/2}\).
+By boundary unitarity it equals the operator norm of \(G\) on \(\Re u=0\) and of its
+carrier partial transpose on \(\Re u=l\). Partial transpose preserves the Hilbert--Schmidt
+norm. On both edges the logarithmic derivative of this scale for the rescaled gate vanishes
+by \eqref{eq:V1}. Indeed \(1-A-B-D=0\) continues to both edges, so the real normal is
+orthogonal to \(w_0(u)\) in the Hermitian inner product. Thus \(\partial_\delta b_\delta(v)|_0=-\Re b(iv)\) and
 similarly on the other side. The harmonic extension of these differentiated data is \(-\Re
 b(u)\), by uniqueness for growth below \(\pi/l\) (apply a positive harmonic barrier of slightly
 larger exponential order on truncated strips). At a real point the added log scale has
@@ -2534,7 +2549,7 @@ In this two-layer model \(J\) denotes the new pair coupling. Since \(2D^2<a^2\),
  c_6=\frac{1}{\tanh(2J)}=\frac{2(a+D)}{a+2D}\in(\sqrt2,2).
 \] Wired means plus for both spins. Write \(\eta=st\). It suffices to prove that its wired mean
 tends to zero. Indeed the two individual spin means are equal and their product is bounded
-above by the product-spin mean by the duplicate comparison in §2. An individual mean is exactly
+above by the product-spin mean by the duplicate comparison in Section~\ref{sec:V2}. An individual mean is exactly
 its bond connection probability to the wired boundary. If this tends to zero the wired limit
 has no infinite cluster because finite box wired measures dominate the limit, so a connection
 to the exterior in the limit is bounded by the finite wired probability.
@@ -2931,7 +2946,7 @@ crossing, Yang--Baxter, the logarithmic potential and its folded Green
 function deficit, scalar reflections, the product, and the critical normal
 variation. At widths two and four there are \(68\) tests of the
 triangularization and the norm periods. Three further tests compare the
-product on the free-fermion line \(P=2\gamma\) with the \(XY\)
+product on the decoupled-Ising line \(P=2\gamma\) (the free-fermion \(XY\) chain) with the
 expression \((1-4/C_0^2)^{1/4}\) for \(J_0=1\).
 For the two ordered examples below, real elliptic integrals recover the
 parameters independently of the theta products used to reconstruct
@@ -3082,6 +3097,11 @@ Preprint (2026). \doi{10.5281/zenodo.25636410}.
 Q.~Peng and P.~Wu.
 Exact critical fugacity and phase transition for the hard-hexagon model.
 \href{https://github.com/zxcipo753/exact-critical-fugacity-phase-transition-hard-hexagon-model}{Manuscript and companion calculations} (2026).
+
+\bibitem{Quano}
+Y.-H. Quano. Spontaneous polarization of the \(\mathbb Z_n\)-Baxter model.
+\emph{Mod. Phys. Lett. A} \textbf{8} (1993), no.~35, 3363--3375.
+\doi{10.1142/S0217732393003792}.
 
 \bibitem{Weg}
 F.~J. Wegner. Duality relation between the Ashkin--Teller and the eight-vertex model.

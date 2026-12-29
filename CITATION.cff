@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "Please cite the authors and the accompanying preprint when using these calculations."
 type: software
 title: "Gibbs measures and spontaneous polarization in the symmetric eight-vertex model"
-version: 1.0.0
-date-released: 2026-12-30
+version: "1.0.1"
+date-released: "2026-12-30"
 authors:
   - given-names: Qian
     family-names: Peng

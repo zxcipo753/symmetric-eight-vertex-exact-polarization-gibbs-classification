@@ -28,7 +28,7 @@ To write the optional table beside the script, run the command below in a workin
 
     python3 -W error -I -B -O verify.py --csv
 
-Each row of the table specifies the weight c in (1, 2, c, 1), width, relative flux, carrier flip, closure sign, reversal and shift. The denominator traces four rows with the indicated projection and shift. The horizontal and vertical numerators mark corresponding edges in two consecutive rows with that same denominator. The closure sign uses the initial carrier. Using the final carrier instead gives the same four-row expressions because any seam sign occurs an even number of times. Signed ratios need not be probabilities. The shift is a trace insertion. Commutation is tested with the seam-adjusted regular shift.
+Each row of the table specifies the weight c in (1, 2, c, 1), width, relative flux, carrier flip, closure sign, reversal and shift. The denominator traces four rows with the indicated projection and shift. The horizontal and vertical numerators mark corresponding edges in two consecutive rows with that same denominator. The closure sign uses the final carrier. The horizontal mark uses the incoming carrier. Signed ratios need not be probabilities. The shift is a trace insertion. Commutation is tested with the seam-adjusted regular shift.
 
 Rebuild the paper with Tectonic. The bibliography is part of the source.
 
