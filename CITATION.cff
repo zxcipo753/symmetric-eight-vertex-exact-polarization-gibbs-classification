@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the authors and the accompanying preprint when using these calculations."
+type: software
+title: "Gibbs measures and spontaneous polarization in the symmetric eight-vertex model"
+version: 1.0.0
+date-released: 2026-12-30
+authors:
+  - given-names: Qian
+    family-names: Peng
+    email: qianpeng@student.unimelb.edu.au
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+  - given-names: Peiwei
+    family-names: Wu
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+repository-code: "https://github.com/zxcipo753/symmetric-eight-vertex-exact-polarization-gibbs-classification"
+license: CC-BY-4.0
+keywords:
+  - eight-vertex model
+  - Gibbs measures
+  - spontaneous polarization
+  - transfer matrices
+  - statistical mechanics

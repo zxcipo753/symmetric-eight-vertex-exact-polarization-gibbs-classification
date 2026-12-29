@@ -1,0 +1,27 @@
+{
+  "title": "Gibbs measures and spontaneous polarization in the symmetric eight-vertex model",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "We classify the infinite-volume Gibbs measures on arrows for the symmetric eight-vertex model on the square lattice with strictly positive weights. There is a unique measure when the largest weight is at most the sum of the other three. Under strict inequality the effect of arbitrary admissible exteriors decays exponentially in total variation on a concentric square of one quarter the radius. In each ordered region there are exactly two extremal measures, exchanged by reversal. We evaluate their polarization by the Baxter–Kelland product and identify the positive measure both by reference boundary arrows and by a positive staggered field removed after the thermodynamic limit. The proof separates the twisted row spectra, derives the one-point equations on a common Schmidt space and uses annuli and entropy to pass from rows to arbitrary Gibbs measures. At equality a pressure derivative and a separate height comparison replace spectral separation.",
+  "creators": [
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485"
+    },
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669"
+    }
+  ],
+  "publication_date": "2026-12-30",
+  "version": "1.0.0",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "eight-vertex model",
+    "Gibbs measures",
+    "spontaneous polarization",
+    "transfer matrices",
+    "statistical mechanics"
+  ]
+}
