@@ -2972,8 +2972,28 @@ These comparisons give no estimate of a convergence rate and do not
 verify spectral separation, Schmidt limits, spatial mixing or the Gibbs
 classification.
 
+\subsection*{Formalization}
+The Stage-1 archive \texttt{EightVertex-lean4-stage1-v102.tar.gz} contains
+a partial Lean~4 formalization with 134 named theorems in 18 modules.
+Three explicit addition identities imply the local Yang--Baxter relations.
+When both block determinants are nonzero, the library constructs the
+inverse intertwiner and proves row commutation for all four seams in
+both conventions. It also proves the two-to-one spin lifts on the plane
+and on tori with twists, finite Gibbs resampling, marked-edge duality,
+positivity for anchored networks in the principal region with positive
+weights and plus stubs, and local critical bond and height identities,
+including the plaquette FKG inequality. For \(0<q<x^2<1\) it proves
+absolute summability of the logarithms and convergence of the
+Baxter--Kelland product to a value in \((0,1)\).
+
+The proofs of the nine numbered results and the introductory theorem
+as a whole remain in the text. The formalization does not establish the
+spectral gap, Schmidt limits, existence or classification of infinite-volume
+DLR measures, the two periods, spatial mixing, or the identification of
+the product with a Gibbs expectation.
+
 \section*{Author contributions and use of AI}
-Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, and manuscript drafting.
+Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript and the Lean 4 formalization scope, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, Lean 4 formalization, verification scripting, and manuscript drafting.
 
 \pdfbookmark[1]{References}{refs}
 \begin{thebibliography}{99}
@@ -3095,7 +3115,7 @@ Preprint (2026). \doi{10.5281/zenodo.25636410}.
 
 \bibitem{PW}
 Q.~Peng and P.~Wu.
-Exact critical fugacity and phase transition for the hard-hexagon model.
+Gibbs measures for the hard-hexagon model at all activities.
 \href{https://github.com/zxcipo753/exact-critical-fugacity-phase-transition-hard-hexagon-model}{Manuscript and companion calculations} (2026).
 
 \bibitem{Quano}
