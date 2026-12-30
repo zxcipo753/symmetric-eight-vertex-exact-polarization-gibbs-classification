@@ -2,7 +2,7 @@
   "title": "Gibbs measures and spontaneous polarization in the symmetric eight-vertex model",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "description": "We classify the infinite-volume Gibbs measures on arrows for the symmetric eight-vertex model on the square lattice with strictly positive weights. There is a unique measure when the largest weight is at most the sum of the other three. Under strict inequality the effect of arbitrary admissible exteriors decays exponentially in total variation on a concentric square of one quarter the radius. In each ordered region there are exactly two extremal measures, exchanged by reversal. We evaluate their polarization by the Baxter–Kelland product and identify the positive measure both by reference boundary arrows and by a positive staggered field removed after the thermodynamic limit. The proof separates the twisted row spectra, derives the one-point equations on a common Schmidt space and uses annuli and entropy to pass from rows to arbitrary Gibbs measures. At equality a pressure derivative and a separate height comparison replace spectral separation. The Stage-1 Lean 4 companion covers finite transfer matrices, local symmetries and duality, spin lifts, finite resampling, critical local identities and convergence bounds for the scalar product, leaving the spectral gap and infinite-volume Gibbs classification outside its scope.",
+  "description": "We classify all zero-field arrow Gibbs laws of the symmetric eight-vertex model on the square lattice with strictly positive weights. The law is unique when the largest weight is at most the sum of the other three. Under strict inequality the effect of arbitrary admissible exteriors across a macroscopic buffer is exponentially small in total variation. In each ordered region there are exactly two extremal laws, exchanged by reversal. Their polarizations are the two signs of the Baxter–Kelland product. Reference boundary arrows select the positive law with exponential accuracy on a growing square. On even square tori we identify the phase selected by a positive field removed after the thermodynamic limit and the limiting mixtures on the inverse volume scale. The proof combines twisted row spectra, a common Schmidt space, annular comparison and entropy. At equality it uses a pressure derivative and a height comparison. The Stage-1 Lean 4 companion covers finite transfer identities, spin lifts, local duality, finite resampling, local critical identities and convergence of the scalar product. Spectral separation and the infinite-volume conclusions are proved in the paper.",
   "creators": [
     {
       "name": "Peng, Qian",
@@ -14,7 +14,7 @@
     }
   ],
   "publication_date": "2026-12-30",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.25765241",

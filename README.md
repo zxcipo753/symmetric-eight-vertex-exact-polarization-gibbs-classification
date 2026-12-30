@@ -1,16 +1,18 @@
 Gibbs measures and spontaneous polarization in the symmetric eight-vertex model
 
 Qian Peng and Peiwei Wu  
-v1.0.2 · December 30, 2026  
+December 30, 2026  
 Correspondence to Qian Peng at qianpeng@student.unimelb.edu.au
 
 https://github.com/zxcipo753/symmetric-eight-vertex-exact-polarization-gibbs-classification
 
-The paper classifies infinite-volume Gibbs measures on arrows for strictly positive symmetric eight-vertex weights on the square lattice. The largest weight determines the three cases. If it is smaller than the sum of the others, the joint law on a concentric square of one quarter the radius becomes exponentially insensitive to the exterior. At equality the law is unique. If it is larger, there are two extremal laws. After choosing the dominant type as reference, their mean relative arrows are the two signs of the Baxter–Kelland product. Reference stubs select the positive law, as does a positive field sent to zero after the even-torus limit.
+The paper classifies all zero-field arrow Gibbs laws of the symmetric eight-vertex model on the square lattice with strictly positive weights. There is a unique law if the largest weight is at most the sum of the other three. Under strict inequality the effect of arbitrary admissible exteriors decays exponentially in total variation on every concentric square of fixed relative radius less than one. At equality the statement concerns fixed finite windows and gives no rate.
+
+In each ordered region there are two extremal laws. Their mean relative arrows are the two signs of the Baxter–Kelland product after choosing the dominant type as reference. Reference stubs select the positive law with exponentially small error on a square of some positive relative radius depending on the weights. On even square tori a positive field removed after the thermodynamic limit selects the same law. For real fields tending to zero the paper also gives the limiting mixture whenever the field times the number of vertices has a limit in the extended real line.
 
 ## Reading the paper
 
-The theorem gives the arrow, field and elliptic conventions. Sections I and II treat spectral separation and the one-point product. Section III handles arbitrary boundary data, the quotient by simultaneous face reversal and the field limit. Section IV proves the buffered estimate and identifies the pinned state by duality. Section V treats the critical surface. Strict positivity is used throughout. The theorem gives no critical rate of convergence.
+The introductory theorem specifies the arrow, field and elliptic conventions. Sections I and II treat spectral separation and the one-point product. Section III passes from rows to Gibbs laws, accounts for simultaneous face reversal and treats field selection. At fixed positive field in the reference direction the boundary estimate there implies uniqueness among periodic laws in the ordered region and on its critical boundary. Section IV proves buffered mixing and quantitative selection by reference stubs. Section V treats critical uniqueness at zero field.
 
 ## Reproduction
 
@@ -34,20 +36,20 @@ Rebuild the paper with Tectonic. The bibliography is part of the source.
 
     tectonic main.tex
 
-The manifest covers the distributed source, PDF, verifier, README and citation file. The deposit metadata file `.zenodo.json` is excluded from `SHA256SUMS.txt`. Rebuilding the PDF can change its checksum. The license is Creative Commons Attribution 4.0 International.
+The source distribution includes the manuscript, verifier, README, citation and deposit metadata, the Lean companion and a checksum manifest. It contains no typeset PDF. Regenerating a PDF requires a new checksum for that file. The license is Creative Commons Attribution 4.0 International.
 
 ## Lean 4 verification
 
-The Stage-1 companion `EightVertex-lean4-stage1-v102.tar.gz` contains 134 named theorems in 18 modules. These include local Yang–Baxter relations under explicit addition identities, commutation for the four seams with a nonsingular intertwiner, plane and torus spin lifts, finite resampling and marked-edge duality, pinned positivity under the stated connectivity and weight assumptions, and local critical bond and height inequalities. The scalar product converges to a value strictly between zero and one for `0 < q < x² < 1`.
+The Stage-1 companion `EightVertex-lean4-stage1.tar.gz` contains 134 named theorems in 18 modules. These include local Yang–Baxter relations under explicit addition identities, commutation for the four seams with a nonsingular intertwiner, plane and torus spin lifts, finite resampling and marked-edge duality, pinned positivity under the stated connectivity and weight assumptions, and local critical bond and height inequalities. The scalar product converges to a value strictly between zero and one for `0 < q < x² < 1`.
 
-All nine numbered results and the introductory theorem still require arguments in the paper. The library does not prove the spectral gap, Schmidt limits, infinite-volume existence, periodicity and classification, spatial mixing, or the formula for the Gibbs expectation.
+All nine numbered results and the introductory theorem still require arguments in the paper. The library does not prove the spectral gap, Schmidt limits, infinite-volume existence, periodicity and classification, spatial mixing, the field limits and zero locations, quantitative boundary selection, or the formula for the Gibbs expectation.
 
 Unpack the companion in a new subdirectory beside `main.tex`. From that subdirectory run
 
     python3 -I -B check_bundle.py
     python3 -I -B check_scope.py ../main.tex
 
-The first command verifies file integrity, the export and the two recorded runs. The second checks the manuscript and statement fingerprints for v1.0.1 or v1.0.2. Neither command replays proofs. See `SCOPE.md` in the archive for the mathematical comparison.
+The first command verifies file integrity, the export and the two recorded runs. The second checks the manuscript and statement fingerprints against this exact source. The Lean inputs and kernel records agree with the archived companion. The manuscript index and integrity data refer to the accompanying text. Neither command replays proofs. See `SCOPE.md` in the archive for the mathematical comparison.
 
 ## Author contributions and use of AI
 
