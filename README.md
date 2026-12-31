@@ -36,7 +36,7 @@ Rebuild the paper with Tectonic. The bibliography is part of the source.
 
     tectonic main.tex
 
-The source distribution includes the manuscript, verifier, README, citation and deposit metadata, the Lean companion and a checksum manifest. It contains no typeset PDF. Regenerating a PDF requires a new checksum for that file. The license is Creative Commons Attribution 4.0 International.
+The release distribution includes the LaTeX manuscript (`main.tex`), compiled PDF (`main.pdf`), verifier (`verify.py`), README, citation and deposit metadata, the Stage-1 Lean 4 companion, and a checksum manifest. Version `v1.1.1` (preserving the original first-release date December 30, 2026) refines the exposition and Section V attribution while leaving every formal statement and proof unchanged, with the Lean 4 companion line index refreshed accordingly. The license is Creative Commons Attribution 4.0 International.
 
 ## Lean 4 verification
 
